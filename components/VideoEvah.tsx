@@ -7,18 +7,18 @@ export default function VideoEvah() {
           controls
           playsInline
           preload="none"
-          poster="/video/evah-consultora-ia-capa.jpg"
+          poster="/video/mundo-evah-capa.jpg"
         >
-          <source src="/video/evah-consultora-ia.mp4" type="video/mp4" />
+          <source src="/video/mundo-evah.mp4" type="video/mp4" />
         </video>
         <div className="flex flex-col gap-4">
-          <div className="font-mono text-xs uppercase tracking-wide text-accent-strong">Veja em pouco mais de 1 minuto</div>
+          <div className="font-mono text-xs uppercase tracking-wide text-accent-strong">O mundo Evah em 1 minuto</div>
           <h2 className="font-display font-bold text-[30px] md:text-[36px] text-text-primary leading-tight">
-            Uma consultora de IA ao seu lado, e IAs que trabalham junto com a sua equipe
+            Conheça cada Evah: do primeiro contato do lead até a gestão da rede
           </h2>
           <p className="text-text-secondary leading-relaxed">
-            Como a Evah conecta os seus dados, as mídias digitais e os processos da clínica, encontra onde vender
-            mais, monta a estratégia com você e coloca o plano em prática com a sua equipe.
+            Atendimento, Consultora, Renovação, Recuperadora, Mkt, Grupo, Indicações, Confirmação, o discador e o app
+            da equipe, e o painel da rede. Cada uma cuida de uma parte da venda, e todas trabalham junto com a sua equipe.
           </p>
           <p className="text-xs text-text-tertiary">Telas ilustrativas com dados fictícios.</p>
         </div>
